@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>uwu</class>
+ <widget class="QWidget" name="uwu">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>914</width>
+    <height>325</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0">
+    <widget class="QTextEdit" name="textEdit">
+     <property name="html">
+      <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Segoe UI'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; color:#000000;&quot;&gt;Готы - &lt;/span&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;(&lt;/span&gt;&lt;a name=&quot;mwDA&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;а&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;нгл. &lt;/span&gt;&lt;a name=&quot;mwDQ&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; font-style:italic; color:#000000; background-color:#ffffff;&quot;&gt;G&lt;/span&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; font-style:italic; color:#000000; background-color:#ffffff;&quot;&gt;oths&lt;/span&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;, от &lt;/span&gt;&lt;a name=&quot;mwDg&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%8F%D0%B7%D1%8B%D0%BA&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;а&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;нгл. &lt;/span&gt;&lt;a name=&quot;mwDw&quot;&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; font-style:italic; color:#000000; background-color:#ffffff;&quot;&gt;g&lt;/span&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; font-style:italic; color:#000000; background-color:#ffffff;&quot;&gt;othic&lt;/span&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt; — &lt;/span&gt;&lt;a name=&quot;mwEQ&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%82%D0%B8%D0%BA%D0%B0_(%D0%B7%D0%BD%D0%B0%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;г&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;отический) — &lt;/span&gt;&lt;a name=&quot;mwEg&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B1%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;с&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;убкультура, распространившаяся в конце &lt;/span&gt;&lt;a name=&quot;mwEw&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/1970-%D0%B5_%D0%B3%D0%BE%D0%B4%D1%8B&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;1&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;970-х годов в &lt;/span&gt;&lt;a name=&quot;mwFA&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;В&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;еликобритании на базе &lt;/span&gt;&lt;a name=&quot;mwFQ&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%BA&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;п&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;анк-движения. Готическая субкультура достаточно разнообразна и неоднородна, однако для всех её представителей в той или иной степени характерны специфически-мрачный образ, интерес к готической музыке, мистике, чёрному юмору, &lt;/span&gt;&lt;a name=&quot;mwFg&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BB%D1%8C%D0%BC_%D1%83%D0%B6%D0%B0%D1%81%D0%BE%D0%B2&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;ф&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;ильмам и &lt;/span&gt;&lt;a name=&quot;mwFw&quot;&gt;&lt;/a&gt;&lt;a href=&quot;https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0_%D1%83%D0%B6%D0%B0%D1%81%D0%BE%D0%B2&quot;&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; text-decoration: underline; color:#000000; background-color:#ffffff;&quot;&gt;л&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'sans-serif'; font-size:18pt; color:#000000; background-color:#ffffff;&quot;&gt;итературе ужасов. Будучи изначально молодёжной, сейчас в мире субкультура представлена людьми в том числе и старшего возраста&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

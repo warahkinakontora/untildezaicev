@@ -1,0 +1,9 @@
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/untitl0099.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/untitl0099_autogen_timestamp_deps.dir
+D:/проээээкт/untitl0099/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/untitl0099_autogen.dir
